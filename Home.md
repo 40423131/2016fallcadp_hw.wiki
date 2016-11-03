@@ -52,3 +52,12 @@ Solvespace -> part model -> assembly -> linkages
 
 OnShape -> part model -> assembly -> linkages
 
+W7
+修改自己東西
+
+W8
+
+課程評量系統: http://pygroup-ag100.rhcloud.com (學員自評與組員互評)
+
+Onshape 課程資料: https://service.mde.tw:8443/downloads/onshape/OnshapeCollegeCurriculum.7z (只要在區域網路可以下載)
+
